@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.png" alt="بنر بازی Redshift — استودیو اماره لبز" width="100%" />
+  <img src="docs/banner.png" alt="Redshift Banner — Amareh Labs Studio" width="100%" />
 </p>
 
 <h1 align="center">Redshift</h1>
@@ -9,16 +9,17 @@
 **بازی مبارزه‌ای سایه و هنرهای رزمی (۱ در برابر ۱) برای اندروید و وب**  
 توسعه‌یافته با **Phaser 3**، **TypeScript**، **Vite** و **Capacitor** توسط **استودیو اماره لبز (Amareh Labs Studio)**
 
-<p align="center">
+</div>
+
+<p align="center" dir="ltr">
   <a href="https://github.com/Amareh-Labs/Redshift/releases/latest/download/Redshift-v1.0.0-debug.apk">
-    <img src="https://img.shields.io/badge/دانلود_مستقیم_نسخه_اندروید-APK_v1.0.0-d7263d?style=for-the-badge&logo=android&logoColor=white" alt="دانلود مستقیم APK" />
+    <img src="https://img.shields.io/badge/Download_Android-APK_v1.0.0-d7263d?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
   </a>
+  &nbsp;
   <a href="https://github.com/Amareh-Labs/Redshift/releases/latest">
-    <img src="https://img.shields.io/badge/صفحه_انتشارها-GitHub_Releases-121216?style=for-the-badge&logo=github&logoColor=white" alt="صفحه انتشارها" />
+    <img src="https://img.shields.io/badge/Releases-GitHub_Releases-121216?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases" />
   </a>
 </p>
-
-</div>
 
 ---
 
