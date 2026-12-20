@@ -1,96 +1,151 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Redshift Banner — Amareh Labs Studio" width="100%" />
+  <img src="docs/banner.png" alt="بنر بازی Redshift — استودیو اماره لبز" width="100%" />
 </p>
 
 <h1 align="center">Redshift</h1>
 
+<div dir="rtl" align="center">
+
+**بازی مبارزه‌ای سایه و هنرهای رزمی (۱ در برابر ۱) برای اندروید و وب**  
+توسعه‌یافته با **Phaser 3**، **TypeScript**، **Vite** و **Capacitor** توسط **استودیو اماره لبز (Amareh Labs Studio)**
+
 <p align="center">
-  <strong>1v1 Martial Arts Shadow Fighting Game for Android &amp; Web</strong><br />
-  Built with <strong>Phaser 3</strong>, <strong>TypeScript</strong>, <strong>Vite</strong>, and <strong>Capacitor</strong> by <strong>Amareh Labs Studio</strong>.
+  <a href="https://github.com/Amareh-Labs/Redshift/releases/latest/download/Redshift-v1.0.0-debug.apk">
+    <img src="https://img.shields.io/badge/دانلود_مستقیم_نسخه_اندروید-APK_v1.0.0-d7263d?style=for-the-badge&logo=android&logoColor=white" alt="دانلود مستقیم APK" />
+  </a>
+  <a href="https://github.com/Amareh-Labs/Redshift/releases/latest">
+    <img src="https://img.shields.io/badge/صفحه_انتشارها-GitHub_Releases-121216?style=for-the-badge&logo=github&logoColor=white" alt="صفحه انتشارها" />
+  </a>
 </p>
 
----
-
-## Features
-
-- **Fluid 60 FPS Combat Engine:** Deterministic fixed-timestep FSM, swept capsule-to-hurtbox weapon collisions, 8-frame input buffering, parry deflections, combo-breaker roll escapes, and wakeup mercy i-frames.
-- **Directional Move Sets:** Unique attacks based on movement direction (`↑+SLASH` Rising Cut, `→+SLASH` Lunge Thrust, `←+SLASH` Spin Cleave, `↓+SLASH` Low Reap, `→+KICK` Spin Kick, `↓+KICK` Sweep Kick), plus regenerating throwing **`KUNAI`** blades and **`SPECIAL ART`** dashes.
-- **Cinematic Finishers & Victory Taunts:** Execute opponents under 15% HP with slow-motion spotlight cinematics and weapon/elemental effects — **`DECAPITATION RUSH`**, **`SHADOW CROSS`**, **`SKY GUILLOTINE`**, and unlockable **`CRIMSON LOTUS`**. Winners stride over fallen foes with rotating taunts.
-- **Best-of-3 Duels & Smart AI:** Classic two-rounds-to-win duels (`FINAL ROUND` on `1–1`) across selectable **`EASY`**, **`NORMAL`**, and **`NIGHTMARE`** difficulties with boss pre-duel quotes.
-- **Multiple Game Modes:**
-  - **Campaign:** 20 handcrafted stages across 4 Chapters with Major Boss fights.
-  - **Endless Tower (Survival):** Escalating single-round waves with wave-clear rewards and high-score tracking.
-  - **Training Dojo:** Infinite HP/Kunai, live floating damage numbers, directional move list, and `DUMMY: SPAR / IDLE` toggle.
-  - **2P Versus (Local):** Two players battling side-by-side on one keyboard.
-- **Deep Armory, Blacksmith & Style Customization:**
-  - 8 Weapon archetypes (`Katana`, `Odachi`, `Dual Sai`, `Naginata`, `Kusarigama`, `Twin Axes`, `Shadow Scythe`, `Broadsword`) upgradable up to **LV.5**.
-  - 8 Headgear styles (`Kasa`, `Kabuto`, `Oni Mask`, `Shinobi Hood`, `Horned War Helm`, `Dragon Crest Kabuto`, `Void Mask`) and 7 Armor sets rendered live in combat.
-  - 14 unlockable fighters with distinct passive perks & stances.
-  - Elemental Blade Enchants (**Fire** burn DoT, **Ice** slow, **Bolt** bonus crit stun, **Void** poison + energy gain).
-  - Full per-part color customization (**Aura Rim**, **Eye Glow**, **Cape**, **Slash Trail**), selectable finishers, and touch button scaling (`SMALL / NORMAL / LARGE`).
-  - First-launch player name prompt displayed on health bars, `VS` intro banners, and the Armory.
-- **Quests & Achievements:** 6 tracked milestones paying out Gold & Shadow Orbs with persistent `localStorage` saves.
-- **Atmospheric Visuals & Glitch-Free Audio:** 10 parallax arenas with smooth offscreen Canvas2D skies, cratered moons, drifting clouds, weather particles (sakura petals, rain, snow, embers, wisps), dust puffs, crescent slash arcs, chromatic split impact flashes, Verlet cloth physics, and procedural Web Audio SFX + ambient Japanese pentatonic music loop.
+</div>
 
 ---
 
-## Controls
+<div dir="rtl">
 
-| Action | Touch (Android) | Keyboard (P1 / Solo) | Keyboard (P2 — Versus) |
+## دانلود و نصب اپلیکیشن (اندروید)
+
+برای دانلود مستقیم آخرین نسخه نصب‌شدنی بازی (`APK`) می‌توانید از لینک زیر استفاده کنید:
+
+- **[دانلود فایل Redshift-v1.0.0-debug.apk](https://github.com/Amareh-Labs/Redshift/releases/latest/download/Redshift-v1.0.0-debug.apk)**
+- **[مشاهده تمام نسخه‌ها و توضیحات در بخش Releases](https://github.com/Amareh-Labs/Redshift/releases/latest)**
+
+> **راهنمای نصب:** پس از دانلود فایل `APK` روی گوشی اندرویدی خود، آن را باز کرده و در صورت نمایش پیام امنیتی، گزینه **Install from unknown sources / نصب از منابع ناشناس** را فعال کنید.
+
+---
+
+## ویژگی‌های کلیدی
+
+- **موتور مبارزه روان با ۶۰ فریم بر ثانیه:** ماشین حالت قطعی (FSM) با گام زمانی ثابت، تشخیص برخورد دقیق سلاح با بدن حریف، بافر ورودی ۸ فریمی، قابلیت دفع ضربه (Parry)، شکستن کمبو با غلت زدن (Combo-Breaker Roll) و ایمنی موقت پس از بلند شدن از زمین تا هیچ‌وقت زیر ضربات حریف قفل نشوید.
+- **حملات جهت‌دار متنوع:** ضربات متفاوت بر اساس جهت حرکت (برش صعودی، یورش خطی، چرخش تیغه، درو کردن پایین، لگد چرخشی و لگد زیرپا)، همراه با پرتاب تیغ **کونای (Kunai)** با بازیابی خودکار و فنون ویژه (**Special Art**).
+- **فینیشرهای سینمایی و حرکات پیروزی:** هنگامی که سلامت حریف به زیر ۱۵٪ می‌رسد، می‌توانید با حرکت آهسته، نورپردازی متمرکز و افکت‌های اختصاصی، یکی از ۴ فینیشر سینمایی (**Decapitation Rush**، **Shadow Cross**، **Sky Guillotine** و فینیشر قابل بازگشایی **Crimson Lotus**) را اجرا کنید.
+- **مبارزات ۳ رانده و هوش مصنوعی پیشرفته:** دوئل‌های کلاسیک برنده ۲ راند از ۳ راند (راند سوم در تساوی ۱–۱)، همراه با سه سطح سختی **آسان (Easy)**، **معمولی (Normal)** و **کابوس (Nightmare)** و دیالوگ‌های ویژه باس‌ها پیش از نبرد.
+- **حالت‌های مختلف بازی:**
+  - **بخش داستانی (Campaign):** ۲۰ مرحله طراحی‌شده در ۴ فصل مختلف همراه با باس‌فایت‌های چالش‌برانگیز.
+  - **برج بی‌نهایت (Endless Tower):** موج‌های پشت‌سرهم و سخت‌شونده با ثبت رکورد و پاداش در پایان هر موج.
+  - **دوجوی تمرینی (Training Dojo):** جان و کونای بی‌نهایت، نمایش لحظه‌ای مقدار آسیب، فهرست حرکات و امکان تغییر حالت حریف تمرینی بین ایستاده و مبارز.
+  - **دونفره محلی (2P Versus):** امکان رقابت دو بازیکن در کنار هم با یک صفحه‌کلید.
+- **اسلحه‌خانه، آهنگری و شخصی‌سازی کامل:**
+  - ۸ کلاس سلاح (**Katana**، **Odachi**، **Dual Sai**، **Naginata**، **Kusarigama**، **Twin Axes**، **Shadow Scythe** و **Broadsword**) با قابلیت ارتقا تا سطح **۵ (LV.5)**.
+  - ۸ نوع کلاه و نقاب و ۷ دست زره که همگی به‌صورت زنده روی کاراکتر در میدان نبرد نمایش داده می‌شوند.
+  - ۱۴ مبارز قابل بازگشایی با استایل و قابلیت غیرفعال اختصاصی.
+  - افسون‌های عنصری تیغه: **آتش** (سوختگی مداوم)، **یخ** (کند کردن حریف)، **صاعقه** (ضربه بحرانی و گیج کردن) و **خلأ** (سم و بازیابی انرژی).
+  - تغییر رنگ اجزای کاراکتر (هاله، چشم‌ها، شنل، رد شمشیر)، انتخاب فینیشر دلخواه و تنظیم اندازه دکمه‌های لمسی (کوچک / متوسط / بزرگ).
+  - دریافت نام بازیکن در اولین ورود و نمایش آن روی نوار سلامت، بنرهای معرفی و اسلحه‌خانه.
+- **ماموریت‌ها و دستاوردها:** ۶ ماموریت قابل دریافت با پاداش سکه و گوی سایه و ذخیره خودکار پیشرفت در حافظه دستگاه.
+- **گرافیک اتمسفریک و صدای بدون باگ:** ۱۰ میدان مبارزه پارالاکس با آسمان‌های نقاشی‌شده، ماه دارای دهانه، ابرهای متحرک، ذرات محیطی (شکوفه گیلاس، باران، برف، اخگر و مه)، فیزیک پارچه Verlet، افکت شکست رنگی در ضربات سنگین، جلوه‌های صوتی Web Audio و موسیقی پس‌زمینه پنتاتونیک ژاپنی.
+
+> *نکته: در حال حاضر رابط کاربری داخل خود بازی به زبان انگلیسی است و کل صفحه مخزن، مستندات و انتشارهای گیت‌هاب به زبان فارسی ارائه شده‌اند.*
+
+---
+
+## کنترل‌های بازی
+
+| حرکت / عمل | لمسی (اندروید) | صفحه‌کلید (بازیکن ۱ / تک‌نفره) | صفحه‌کلید (بازیکن ۲ — دونفره) |
 | --- | --- | --- | --- |
-| Move / Crouch | Left Virtual Joystick | `A` / `D` / `S` | `←` / `→` / `↓` |
-| Jump | `JUMP` Button / Swipe Up / Joystick Up | `W` / `Space` | `↑` |
-| Slash / Directional Slash | `SLASH` Button | `J` | `I` |
-| Kick / Sweep / Spin Kick | `KICK` Button | `K` | `O` |
-| Block / Parry / Escape | `BLOCK` Button (Hold) | `L` | `P` |
-| Roll / Combo-Breaker | `ROLL` Button | `Shift` | `[` |
-| Throwing Blade (`KUNAI`) | `KUNAI` Button | `E` | `;` |
-| Special Art | `ART` Button | `U` | `'` |
-| Execution Finisher | `FINISHER` Button (HP ≤ 15%) | `F` | — |
-| Pause | `II` Button | `Esc` / `P` | `Esc` |
+| حرکت / نشستن | جوی‌استیک سمت چپ | `A` / `D` / `S` | `←` / `→` / `↓` |
+| پرش | دکمه `JUMP` / کشیدن به بالا | `W` / `Space` | `↑` |
+| ضربه شمشیر / جهت‌دار | دکمه `SLASH` | `J` | `I` |
+| لگد / زیرپا / چرخشی | دکمه `KICK` | `K` | `O` |
+| دفاع / پری / رهایی | نگه‌داشتن دکمه `BLOCK` | `L` | `P` |
+| غلت زدن / شکستن کمبو | دکمه `ROLL` | `Shift` | `[` |
+| پرتاب تیغ (`KUNAI`) | دکمه `KUNAI` | `E` | `;` |
+| فن ویژه (`ART`) | دکمه `ART` | `U` | `'` |
+| فینیشر (سلامت حریف ≤ ۱۵٪) | دکمه `FINISHER` | `F` | — |
+| توقف (Pause) | دکمه `II` | `Esc` / `P` | `Esc` |
 
 ---
 
-## Project Structure
+## ساختار پروژه
+
+</div>
+
+<div dir="ltr">
 
 ```text
 src/
-├── audio/       # Glitch-free procedural Web Audio SFX & ambient music loop
-├── combat/      # FighterFSM, SkeletonRig, VerletChain, MoveSet, HitboxSystem, FighterAI, FinisherDirector
-├── config/      # Responsive 16:9–20:9 viewport, FPS & scene constants
-├── data/        # arenas.json, armory.json, fighters.json, stages.json, QuestsCatalog.ts
-├── graphics/    # Offscreen Canvas2D ArenaRenderer & pooled VfxPool
-├── platform/    # Capacitor Android NativeBridge (orientation, status bar, haptics)
-├── scenes/      # StudioSplash, Preload, StoryIntro, MainMenu, ChapterSelect, Armory, Quests, Duel, DuelHud, Result
-├── state/       # Versioned SaveManager persistence
-├── types/       # Shared strict TypeScript interfaces
-└── ui/          # Samurai buttons, currency header & native HTML name prompt modal
-android/         # Capacitor Android Gradle project (SDK 34, landscape immersive)
-public/assets/   # Amareh Labs studio mark & Redshift game logo
-docs/            # GitHub banner artwork
+├── audio/       # موتور صدای Web Audio و حلقه موسیقی پس‌زمینه
+├── combat/      # ماشین حالت مبارزان، اسکلت، فیزیک پارچه، حرکات، هیت‌باکس، هوش مصنوعی و فینیشرها
+├── config/      # تنظیمات تصویر واکنش‌گرا (16:9 تا 20:9)، نرخ فریم و ثابت‌های صحنه
+├── data/        # داده‌های میدان‌ها، اسلحه‌خانه، مبارزان، مراحل و ماموریت‌ها
+├── graphics/    # رندرر میدان مبارزه و سیستم بهینه افکت‌ها (VfxPool)
+├── platform/    # پل ارتباطی Capacitor برای اندروید (چرخش صفحه، نوار وضعیت و لرزش)
+├── scenes/      # صحنه‌های اسپلش، بارگذاری، داستان، منوی اصلی، فصل‌ها، اسلحه‌خانه، ماموریت و دوئل
+├── state/       # مدیریت ذخیره و بازیابی پیشرفت بازیکن (SaveManager)
+├── types/       # رابط‌ها و تایپ‌های TypeScript
+└── ui/          # دکمه‌ها، نوار منابع و پنجره ورود نام بازیکن
+android/         # پروژه Android Gradle ساخته‌شده با Capacitor (SDK 34)
+public/assets/   # نشان رسمی اماره لبز و لوگوی بازی Redshift
+docs/            # بنر گیت‌هاب
 ```
+
+</div>
+
+<div dir="rtl">
 
 ---
 
-## Build & Run
+## راهنمای ساخت و اجرا از سورس
 
-### Web Development
+### اجرای نسخه وب (محیط توسعه)
+
+</div>
+
+<div dir="ltr">
+
 ```bash
 npm install
 npm run dev
 ```
 
-### Production Build & Android APK (Capacitor)
+</div>
+
+<div dir="rtl">
+
+### ساخت نسخه نهایی و خروجی APK اندروید (Capacitor)
+
+</div>
+
+<div dir="ltr">
+
 ```bash
 npm run build
 npx cap sync android
 cd android
 ./gradlew assembleDebug
 ```
-The compiled debug APK outputs to `android/app/build/outputs/apk/debug/app-debug.apk`.
+
+</div>
+
+<div dir="rtl">
+
+فایل `APK` ساخته‌شده در مسیر `android/app/build/outputs/apk/debug/app-debug.apk` قرار می‌گیرد.
 
 ---
 
-## Credits
+## سازنده
 
-Designed and developed by **Amareh Labs Studio** — *Software & Automation Studio*.
+طراحی و توسعه‌یافته توسط **استودیو اماره لبز (Amareh Labs Studio)** — *استودیوی نرم‌افزار و اتوماسیون*
+
+</div>
