@@ -280,21 +280,37 @@ export class MainMenuScene extends Phaser.Scene {
 
     createSamuraiButton({
       scene: this,
-      x: btnX,
+      x: btnX - 118,
       y: 576,
-      width: 250,
+      width: 218,
+      height: 46,
+      label: 'WI-FI / LAN',
+      sublabel: '1V1 & 2V2 BOTS',
+      fillColor: 0x0e2a2d,
+      borderColor: 0x72efdd,
+      fontSize: 15,
+      scrollFactor: 0,
+      depth: 45,
+      onClick: () => this.scene.start(SCENE_KEYS.LAN_LOBBY)
+    });
+
+    createSamuraiButton({
+      scene: this,
+      x: btnX + 118,
+      y: 576,
+      width: 218,
       height: 46,
       label: 'STORY PROLOGUE',
       fillColor: 0x160f1a,
       borderColor: 0xe0b354,
-      fontSize: 16,
+      fontSize: 15,
       scrollFactor: 0,
       depth: 45,
       onClick: () => this.scene.start(SCENE_KEYS.STORY_INTRO, { slide: 0 })
     });
 
     this.add
-      .text(w * 0.5, h - 24, 'MADE BY AMAREH LABS STUDIO  •  V1.0', {
+      .text(w * 0.5, h - 24, 'MADE BY AMAREH LABS STUDIO  •  V1.1', {
         fontFamily: FONTS.UI,
         fontSize: '13px',
         color: '#e6c97a',

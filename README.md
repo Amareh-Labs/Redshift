@@ -12,8 +12,8 @@
 </div>
 
 <p align="center" dir="ltr">
-  <a href="https://github.com/Amareh-Labs/Redshift/releases/latest/download/Redshift-v1.0.0-debug.apk">
-    <img src="https://img.shields.io/badge/Download_Android-APK_v1.0.0-d7263d?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
+  <a href="https://github.com/Amareh-Labs/Redshift/releases/latest/download/Redshift-v1.1.0-debug.apk">
+    <img src="https://img.shields.io/badge/Download_Android-APK_v1.1.0-d7263d?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
   </a>
   &nbsp;
   <a href="https://github.com/Amareh-Labs/Redshift/releases/latest">
@@ -29,8 +29,8 @@
 
 برای دانلود مستقیم آخرین نسخه نصب‌شدنی بازی (`APK`) می‌توانید از لینک زیر استفاده کنید:
 
-- **[دانلود فایل Redshift-v1.0.0-debug.apk](https://github.com/Amareh-Labs/Redshift/releases/latest/download/Redshift-v1.0.0-debug.apk)**
-- **[مشاهده تمام نسخه‌ها و توضیحات در بخش Releases](https://github.com/Amareh-Labs/Redshift/releases/latest)**
+- **[دانلود آخرین نسخه — Redshift-v1.1.0-debug.apk](https://github.com/Amareh-Labs/Redshift/releases/latest/download/Redshift-v1.1.0-debug.apk)**
+- **[مشاهده تاریخچه تمام نسخه‌ها (v1.0.0 و v1.1.0) در Releases](https://github.com/Amareh-Labs/Redshift/releases)**
 
 > **راهنمای نصب:** پس از دانلود فایل `APK` روی گوشی اندرویدی خود، آن را باز کرده و در صورت نمایش پیام امنیتی، گزینه **Install from unknown sources / نصب از منابع ناشناس** را فعال کنید.
 
@@ -46,6 +46,7 @@
   - **بخش داستانی (Campaign):** ۲۰ مرحله طراحی‌شده در ۴ فصل مختلف همراه با باس‌فایت‌های چالش‌برانگیز.
   - **برج بی‌نهایت (Endless Tower):** موج‌های پشت‌سرهم و سخت‌شونده با ثبت رکورد و پاداش در پایان هر موج.
   - **دوجوی تمرینی (Training Dojo):** جان و کونای بی‌نهایت، نمایش لحظه‌ای مقدار آسیب، فهرست حرکات و امکان تغییر حالت حریف تمرینی بین ایستاده و مبارز.
+  - **مولتی‌پلیر شبکه‌ای وای‌فای و هات‌اسپات (WI-FI / LAN):** اتصال مستقیم دو گوشی بدون نیاز به اینترنت روی یک وای‌فای یا هات‌اسپات با کد اتاق کوتاه (مانند `R2B01`). دارای دو حالت **تک‌به‌تک (`1V1 DUEL`)** و **همکاری دونفره در برابر ۲ ربات (`2V2 VS BOTS`)**!
   - **دونفره محلی (2P Versus):** امکان رقابت دو بازیکن در کنار هم با یک صفحه‌کلید.
 - **اسلحه‌خانه، آهنگری و شخصی‌سازی کامل:**
   - ۸ کلاس سلاح (**Katana**، **Odachi**، **Dual Sai**، **Naginata**، **Kusarigama**، **Twin Axes**، **Shadow Scythe** و **Broadsword**) با قابلیت ارتقا تا سطح **۵ (LV.5)**.

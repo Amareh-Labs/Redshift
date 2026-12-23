@@ -8,6 +8,8 @@ import { MainMenuScene } from '@/scenes/MainMenuScene';
 import { ChapterSelectScene } from '@/scenes/ChapterSelectScene';
 import { ArmoryScene } from '@/scenes/ArmoryScene';
 import { QuestsScene } from '@/scenes/QuestsScene';
+import { LanLobbyScene } from '@/scenes/LanLobbyScene';
+import { LanDuelScene } from '@/scenes/LanDuelScene';
 import { DuelScene } from '@/scenes/DuelScene';
 import { DuelHudScene } from '@/scenes/DuelHudScene';
 import { ResultScene } from '@/scenes/ResultScene';
@@ -44,6 +46,8 @@ const phaserConfig: Phaser.Types.Core.GameConfig = {
     ChapterSelectScene,
     ArmoryScene,
     QuestsScene,
+    LanLobbyScene,
+    LanDuelScene,
     DuelScene,
     DuelHudScene,
     ResultScene

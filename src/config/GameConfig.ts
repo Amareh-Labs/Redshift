@@ -9,6 +9,8 @@ export const SCENE_KEYS = {
   CHAPTER_SELECT: 'ChapterSelectScene',
   ARMORY: 'ArmoryScene',
   QUESTS: 'QuestsScene',
+  LAN_LOBBY: 'LanLobbyScene',
+  LAN_DUEL: 'LanDuelScene',
   DUEL: 'DuelScene',
   DUEL_HUD: 'DuelHudScene',
   RESULT: 'ResultScene'

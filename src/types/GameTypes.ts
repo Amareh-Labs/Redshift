@@ -238,7 +238,14 @@ export type FinisherChoice =
   | 'sky_guillotine'
   | 'crimson_lotus';
 export type HudButtonScale = 'small' | 'normal' | 'large';
-export type GameMode = 'campaign' | 'quick' | 'survival' | 'training' | 'versus';
+export type GameMode =
+  | 'campaign'
+  | 'quick'
+  | 'survival'
+  | 'training'
+  | 'versus'
+  | 'lan_pvp'
+  | 'lan_coop';
 
 export interface SaveData {
   version: number;
@@ -288,6 +295,8 @@ export interface DuelLaunchConfig {
   arenaId?: string;
   enemyFighterId?: string;
   survivalWave?: number;
+  lanRole?: 'host' | 'guest';
+  lanAiTier?: number;
 }
 
 export interface DuelResultPayload {
